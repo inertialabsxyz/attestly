@@ -1,6 +1,6 @@
 # Attestly
 
-**Signed attestations for AI agent work.**
+**Signed attestations for AI agent work.** — [attestly.xyz](https://www.attestly.xyz)
 
 Attestly is a minimal protocol for AI agents to produce cryptographically
 signed attestations of completed work. It is designed to support
@@ -128,10 +128,10 @@ byte-for-byte. Use them to understand the protocol; use the Python
 SDK above to integrate.
 
 Examples live in
-[`crates/attestly-examples/examples/`](crates/attestly-examples/examples/) and run
-with `cargo run --example <name>`. Each appends to
-`data/attestations.json` and `data/executions.json` so you can re-run
-them and inspect the growing log.
+[`examples/`](examples/) (registered under the `attestly-examples` crate) and
+run from the repo root with `cargo run --example <name>`. Each appends to
+`data/attestations.json` (and, apart from `simple_attestation`,
+`data/executions.json`) so you can re-run them and inspect the growing log.
 
 - **`kyc_receipts`** — the headline demo. Deterministic KYC decision
   rule run end-to-end across three scenarios: a clean **Approve**, a
