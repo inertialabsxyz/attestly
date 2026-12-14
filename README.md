@@ -112,7 +112,7 @@ SQLite for persistence. The Python SDK sits on top via PyO3 bindings
 
 ## Audit viewer
 
-[`tools/audit-viewer/`](tools/audit-viewer/) is a single-file static
+[`tools/audit-viewer/`](tools/audit-viewer/) is a single-page static
 HTML viewer — no build step, no server. Drop an `attestations.jsonl`
 (from the LangGraph SDK) or `attestations.json` + `executions.json`
 (from the Rust examples) onto it and every signature is re-verified in
